@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vortigo: mini-portal clean e responsivo de jogos de quebra-cabeça para desktop e celular.">
+  <title>Vortigo — Jogos de Quebra-Cabeça</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Vortigo, página inicial">
+        <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="v" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#42E8C5"/>
+              <stop offset="100%" stop-color="#5685FF"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(5 4)">
+            <path d="M54 9 L91 9 L70 44 L96 44 L51 103 L62 61 L35 61 Z" fill="url(#v)"/>
+            <path d="M22 31 Q5 56 24 80" stroke="#42E8C5" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M99 23 Q119 55 96 82" stroke="#5685FF" stroke-width="5" fill="none" stroke-linecap="round"/>
+          </g>
+          <text class="logo-word" x="135" y="75" font-family="Arial, sans-serif" font-size="43" font-weight="800" letter-spacing="-2">VORTIGO</text>
+        </svg>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="navegacao-principal"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="navegacao-principal" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#inicio" data-section="inicio" aria-current="page">Início</a></li>
+          <li><a class="nav-link" href="#catalogo" data-section="catalogo">Jogos</a></li>
+          <li><a class="nav-link" href="#contato" data-section="contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-controls" role="search" aria-label="Buscar jogos">
+          <label class="sr-only" for="busca-jogo">Buscar jogo</label>
+          <input
+            type="search"
+            id="busca-jogo"
+            class="header-input"
+            placeholder="Buscar jogo..."
+            autocomplete="off"
+          >
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ativar modo escuro" aria-pressed="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero alternável entre Destaque e Novo -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-destaque">
+      <div class="container">
+        <div class="hero-switcher">
+          <div class="hero-tabs" role="tablist" aria-label="Alternar entre destaque e lançamento">
+            <button type="button" class="hero-tab" id="tab-destaque" role="tab" aria-selected="true" data-slide="0">
+              Destaque
+            </button>
+            <button type="button" class="hero-tab" id="tab-novo" role="tab" aria-selected="false" data-slide="1">
+              Novo
+            </button>
+          </div>
+          <div class="hero-arrows" aria-label="Navegar pelos destaques">
+            <button type="button" class="icon-btn" id="hero-prev" aria-label="Destaque anterior">‹</button>
+            <button type="button" class="icon-btn" id="hero-next" aria-label="Próximo destaque">›</button>
+          </div>
+        </div>
+
+        <div class="hero-grid" aria-live="polite">
+          <div>
+            <span class="hero-label" id="hero-label">Destaque da semana</span>
+            <h1 id="titulo-destaque">Memória: partidas rápidas para treinar o foco</h1>
+            <p class="hero-desc" id="hero-desc">
+              Encontre os 8 pares de símbolos no menor número de jogadas. Interface leve, pronta para jogar no celular ou no computador sem instalação.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" id="hero-play" href="jogo.html?id=memoria&jogar=1">Jogar agora</a>
+              <a class="btn btn-secondary" id="hero-details" href="jogo.html?id=memoria">Ver detalhes</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              id="hero-img"
+              src="assets/images/memoria-capa.svg"
+              alt="Tabuleiro do jogo Memória exibindo cartas viradas e pares de símbolos"
+              width="640"
+              height="360"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de jogos -->
+    <section class="section" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="titulo-catalogo">Jogos de quebra-cabeça</h2>
+          <div class="catalog-meta">
+            <p class="results-status" id="status-catalogo" aria-live="polite"></p>
+            <label class="sr-only" for="filtro-dificuldade">Filtrar por dificuldade</label>
+            <select id="filtro-dificuldade" class="header-select">
+              <option value="todas">Dificuldade: Todas</option>
+              <option value="Fácil">Fácil</option>
+              <option value="Médio">Médio</option>
+              <option value="Difícil">Difícil</option>
+            </select>
+          </div>
+        </header>
+
+        <div class="games-grid" id="lista-jogos"></div>
+      </div>
+    </section>
+
+    <!-- Formulário de contato (somente o formulário) -->
+    <section class="section section-surface" id="contato" aria-labelledby="titulo-contato">
+      <div class="container">
+        <div class="contact-wrap">
+          <header class="section-head">
+            <h2 id="titulo-contato">Contato</h2>
+          </header>
+
+          <form class="form-card" id="form-contato" novalidate>
+            <div class="form-group">
+              <label for="campo-nome">
+                Nome <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="campo-nome"
+                name="nome"
+                class="input-control"
+                required
+                minlength="3"
+                autocomplete="name"
+                aria-describedby="ajuda-nome erro-nome"
+              >
+              <p class="field-hint" id="ajuda-nome">Mínimo de 3 caracteres.</p>
+              <p class="field-error" id="erro-nome" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="campo-email">
+                E-mail <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="campo-email"
+                name="email"
+                class="input-control"
+                required
+                autocomplete="email"
+                placeholder="voce@exemplo.com"
+                aria-describedby="ajuda-email erro-email"
+              >
+              <p class="field-hint" id="ajuda-email">Usado apenas para retorno do contato.</p>
+              <p class="field-error" id="erro-email" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="campo-assunto">Assunto</label>
+              <select id="campo-assunto" name="assunto" class="select-control" aria-describedby="ajuda-assunto">
+                <option value="novidades">Avisos de novos jogos</option>
+                <option value="sugestao">Sugestão de quebra-cabeça</option>
+                <option value="usabilidade">Relato de usabilidade</option>
+              </select>
+              <p class="field-hint" id="ajuda-assunto">Selecione o tema da sua mensagem.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="campo-mensagem">Mensagem (opcional)</label>
+              <textarea
+                id="campo-mensagem"
+                name="mensagem"
+                rows="3"
+                class="textarea-control"
+                placeholder="Escreva sua sugestão ou comentário..."
+                aria-describedby="ajuda-mensagem"
+              ></textarea>
+              <p class="field-hint" id="ajuda-mensagem">Não informe dados sensíveis.</p>
+            </div>
+
+            <div class="form-group">
+              <div class="checkbox-row">
+                <input
+                  type="checkbox"
+                  id="campo-privacidade"
+                  name="privacidade"
+                  required
+                  aria-describedby="erro-privacidade"
+                >
+                <label for="campo-privacidade">
+                  Concordo com o aviso de privacidade: os dados não serão compartilhados com terceiros. <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+              </div>
+              <p class="field-error" id="erro-privacidade" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar</button>
+
+            <div class="form-feedback" id="feedback-formulario" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Vortigo • Projeto acadêmico de Usabilidade, Web, Mobile e Jogos (UNA, 2026).</p>
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="jogo.html?id=memoria">Memória</a>
+        <a href="jogo.html?id=2048">2048</a>
+        <a href="jogo.html?id=deslize">Deslize 3×3</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração do jogo 2048 Clássico com blocos numéricos">
+  <defs>
+    <linearGradient id="bg2048" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="20" fill="url(#bg2048)"/>
+  <rect x="180" y="34" width="280" height="292" rx="18" fill="#334155"/>
+  <g transform="translate(196, 50)" font-family="Segoe UI, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="0" y="0" width="54" height="58" rx="10" fill="#E2E8F0"/><text x="27" y="38" fill="#1E293B" font-size="22">2</text>
+    <rect x="64" y="0" width="54" height="58" rx="10" fill="#BAE6FD"/><text x="91" y="38" fill="#0C4A6E" font-size="22">4</text>
+    <rect x="128" y="0" width="54" height="58" rx="10" fill="#FDE68A"/><text x="155" y="38" fill="#78350F" font-size="22">16</text>
+    <rect x="192" y="0" width="54" height="58" rx="10" fill="#FDBA74"/><text x="219" y="38" fill="#7C2D12" font-size="22">32</text>
+
+    <rect x="0" y="68" width="54" height="58" rx="10" fill="#475569"/>
+    <rect x="64" y="68" width="54" height="58" rx="10" fill="#A7F3D0"/><text x="91" y="106" fill="#064E3B" font-size="22">8</text>
+    <rect x="128" y="68" width="54" height="58" rx="10" fill="#FB923C"/><text x="155" y="106" fill="#FFFFFF" font-size="22">64</text>
+    <rect x="192" y="68" width="54" height="58" rx="10" fill="#F97316"/><text x="219" y="106" fill="#FFFFFF" font-size="20">128</text>
+
+    <rect x="0" y="136" width="54" height="58" rx="10" fill="#475569"/>
+    <rect x="64" y="136" width="54" height="58" rx="10" fill="#E2E8F0"/><text x="91" y="174" fill="#1E293B" font-size="22">2</text>
+    <rect x="128" y="136" width="54" height="58" rx="10" fill="#EA580C"/><text x="155" y="174" fill="#FFFFFF" font-size="20">256</text>
+    <rect x="192" y="136" width="54" height="58" rx="10" fill="#DC2626"/><text x="219" y="174" fill="#FFFFFF" font-size="20">512</text>
+
+    <rect x="0" y="204" width="54" height="58" rx="10" fill="#475569"/>
+    <rect x="64" y="204" width="54" height="58" rx="10" fill="#475569"/>
+    <rect x="128" y="204" width="54" height="58" rx="10" fill="#7C3AED"/><text x="155" y="242" fill="#FFFFFF" font-size="18">1024</text>
+    <rect x="192" y="204" width="54" height="58" rx="10" fill="#FACC15"/><text x="219" y="242" fill="#1E293B" font-size="18">2048</text>
+  </g>
+</svg>

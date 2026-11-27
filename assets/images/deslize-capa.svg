@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração do jogo Deslize 3 por 3 com peças numeradas de 1 a 8">
+  <defs>
+    <linearGradient id="bgSlide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="20" fill="url(#bgSlide)"/>
+  <rect x="184" y="40" width="272" height="280" rx="18" fill="#0F172A" fill-opacity="0.45"/>
+  <g transform="translate(202, 58)" font-family="Segoe UI, sans-serif" font-size="34" font-weight="800" text-anchor="middle">
+    <rect x="0" y="0" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="36" y="49" fill="#0F766E">1</text>
+    <rect x="82" y="0" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="118" y="49" fill="#0F766E">2</text>
+    <rect x="164" y="0" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="200" y="49" fill="#0F766E">3</text>
+
+    <rect x="0" y="84" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="36" y="133" fill="#0F766E">4</text>
+    <rect x="82" y="84" width="72" height="74" rx="12" fill="#CCFBF1" stroke="#2DD4BF" stroke-width="3"/><text x="118" y="133" fill="#115E59">5</text>
+    <rect x="164" y="84" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="200" y="133" fill="#0F766E">6</text>
+
+    <rect x="0" y="168" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="36" y="217" fill="#0F766E">7</text>
+    <rect x="82" y="168" width="72" height="74" rx="12" fill="#F8FAFC"/><text x="118" y="217" fill="#0F766E">8</text>
+    <rect x="164" y="168" width="72" height="74" rx="12" fill="#134E4A" stroke="#5EEAD4" stroke-dasharray="6 4" stroke-width="2"/>
+  </g>
+</svg>

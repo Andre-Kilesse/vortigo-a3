@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detalhes do jogo, controles, galeria e partida no navegador — Vortigo.">
+  <title>Detalhes do Jogo — Vortigo</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Vortigo, voltar para a página inicial">
+        <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="v" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#42E8C5"/>
+              <stop offset="100%" stop-color="#5685FF"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(5 4)">
+            <path d="M54 9 L91 9 L70 44 L96 44 L51 103 L62 61 L35 61 Z" fill="url(#v)"/>
+            <path d="M22 31 Q5 56 24 80" stroke="#42E8C5" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M99 23 Q119 55 96 82" stroke="#5685FF" stroke-width="5" fill="none" stroke-linecap="round"/>
+          </g>
+          <text class="logo-word" x="135" y="75" font-family="Arial, sans-serif" font-size="43" font-weight="800" letter-spacing="-2">VORTIGO</text>
+        </svg>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="navegacao-principal"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="navegacao-principal" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#inicio">Início</a></li>
+          <li><a class="nav-link" href="index.html#catalogo" aria-current="page">Jogos</a></li>
+          <li><a class="nav-link" href="index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <form class="header-controls" id="header-search-form" role="search" aria-label="Buscar jogos">
+          <label class="sr-only" for="busca-jogo-header">Buscar jogo</label>
+          <input
+            type="search"
+            id="busca-jogo-header"
+            name="q"
+            class="header-input"
+            placeholder="Buscar jogo..."
+            autocomplete="off"
+          >
+        </form>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ativar modo escuro" aria-pressed="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container">
+    <nav class="breadcrumb" aria-label="Você está em">
+      <ol>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#catalogo">Jogos</a></li>
+        <li aria-current="page" id="breadcrumb-jogo">Carregando...</li>
+      </ol>
+    </nav>
+
+    <article aria-labelledby="titulo-jogo">
+      <section class="detail-hero">
+        <div>
+          <div class="gallery-main">
+            <img
+              id="imagem-principal"
+              src="assets/images/memoria-capa.svg"
+              alt="Imagem principal do jogo selecionado"
+              width="640"
+              height="360"
+            >
+          </div>
+          <div class="gallery-thumbs" id="galeria-miniaturas" role="group" aria-label="Selecionar imagem da galeria"></div>
+        </div>
+
+        <div class="detail-info">
+          <div class="card-tags" id="badges-jogo"></div>
+          <h1 id="titulo-jogo">Carregando jogo...</h1>
+          <p class="detail-summary" id="descricao-jogo"></p>
+
+          <dl class="meta-list">
+            <div>
+              <dt>Dificuldade</dt>
+              <dd id="meta-dificuldade">—</dd>
+            </div>
+            <div>
+              <dt>Tempo médio</dt>
+              <dd id="meta-tempo">—</dd>
+            </div>
+            <div>
+              <dt>Avaliação</dt>
+              <dd id="meta-nota">—</dd>
+            </div>
+          </dl>
+
+          <div class="detail-cta">
+            <button type="button" class="btn btn-primary" id="btn-jogar-agora">
+              Jogar agora
+            </button>
+            <a class="btn btn-secondary" href="index.html#catalogo">
+              Voltar ao catálogo
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Arena Jogável -->
+      <section class="play-arena" id="arena-jogo" aria-labelledby="titulo-arena" hidden>
+        <div class="arena-header">
+          <h2 id="titulo-arena">Arena de Jogo</h2>
+          <div class="arena-stats" id="arena-stats"></div>
+        </div>
+        <p class="arena-status" id="arena-status" role="status" aria-live="polite">
+          Pronto para começar!
+        </p>
+        <div id="arena-board"></div>
+        <div class="arena-controls-bar">
+          <button type="button" class="btn btn-primary" id="btn-reiniciar-jogo">Reiniciar partida</button>
+          <button type="button" class="btn btn-secondary" id="btn-fechar-arena">Fechar jogo</button>
+        </div>
+      </section>
+
+      <!-- Como jogar e controles + Avaliação -->
+      <section class="detail-sections" aria-label="Como jogar e avaliação">
+        <div class="panel">
+          <h2>Como jogar e controles</h2>
+          <ul class="check-list" id="lista-controles"></ul>
+        </div>
+
+        <div class="panel rating-panel" aria-labelledby="titulo-avaliar">
+          <h2 id="titulo-avaliar">Avalie este jogo</h2>
+          <p class="rating-subtitle" id="resumo-avaliacao">Escolha de 1 a 5 estrelas.</p>
+          <div class="star-rating" id="estrelas-avaliacao" role="group" aria-label="Selecionar nota de 1 a 5 estrelas"></div>
+          <p class="rating-feedback" id="feedback-avaliacao" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </article>
+
+    <!-- Outros jogos -->
+    <section class="section" aria-labelledby="titulo-relacionados">
+      <header class="section-head">
+        <h2 id="titulo-relacionados">Outros jogos</h2>
+      </header>
+      <div class="games-grid" id="jogos-relacionados"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Vortigo • Projeto acadêmico de Usabilidade, Web, Mobile e Jogos (UNA, 2026).</p>
+      <div class="footer-links">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#catalogo">Jogos</a>
+        <a href="index.html#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/detail.js"></script>
+</body>
+</html>

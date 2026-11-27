@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Prévia da partida do jogo Memória Neon no celular e desktop">
+  <rect width="640" height="360" rx="20" fill="#0F172A"/>
+  <rect x="36" y="28" width="568" height="44" rx="10" fill="#1E293B"/>
+  <text x="58" y="56" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Movimentos: 12</text>
+  <text x="275" y="56" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Pares: 5 / 8</text>
+  <text x="468" y="56" fill="#34D399" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Recorde: 14</text>
+  <g transform="translate(88, 94)">
+    <rect x="0" y="0" width="102" height="102" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="4"/>
+    <rect x="120" y="0" width="102" height="102" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="4"/>
+    <rect x="240" y="0" width="102" height="102" rx="14" fill="#1E293B" stroke="#475569" stroke-width="3"/>
+    <rect x="360" y="0" width="102" height="102" rx="14" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4"/>
+    <rect x="0" y="120" width="102" height="102" rx="14" fill="#1E293B" stroke="#475569" stroke-width="3"/>
+    <rect x="120" y="120" width="102" height="102" rx="14" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4"/>
+    <rect x="240" y="120" width="102" height="102" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="4"/>
+    <rect x="360" y="120" width="102" height="102" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="4"/>
+    <text x="51" y="64" text-anchor="middle" fill="#047857" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">◆</text>
+    <text x="171" y="64" text-anchor="middle" fill="#1D4ED8" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">▲</text>
+    <text x="291" y="64" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">?</text>
+    <text x="411" y="64" text-anchor="middle" fill="#B45309" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">★</text>
+    <text x="51" y="184" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">?</text>
+    <text x="171" y="184" text-anchor="middle" fill="#B45309" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">★</text>
+    <text x="291" y="184" text-anchor="middle" fill="#047857" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">◆</text>
+    <text x="411" y="184" text-anchor="middle" fill="#1D4ED8" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">▲</text>
+  </g>
+</svg>
